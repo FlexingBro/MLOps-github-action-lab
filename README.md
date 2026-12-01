@@ -1,1 +1,1 @@
-# MLOps-github-action-lab
+# mlops-github-action-lab
